@@ -40,6 +40,11 @@ def read_csv(path):
 def read_layout(path):
     return {r["tier"]: (r["folder"], (r.get("in_build") or r.get("in_tate_build")) == "yes") for r in read_csv(path)}
 
+def clean_name(name):
+    """Drop trailing bracket tags a player doesn't need ([MD], [v1.0], [bl], [FD1089A 317-0018]);
+    keep (...) groups, which carry region and version. MiSTer keys DIP and NVRAM saves on this name."""
+    return re.sub(r"(\s*\[[^\]]*\])+\s*$", "", name) or name
+
 def safe_name(name):
     name = re.sub(r'[<>:"/\\|?*]', "-", name)  # characters Windows / exFAT won't take
     return re.sub(r"\s+", " ", name).strip().rstrip(".")
@@ -108,7 +113,7 @@ def main(picks, data_dir, out_dir, *sources):
         blob = open(src, "rb").read()
         game_zips.append((mra_zips(blob), r["core"] == "ikacore_CV1k"))
         used_cores.add((r["database"], r["core"].lower()))
-        base = display.get(r["setname"]) or os.path.basename(r["mra_path"])[:-4]
+        base = display.get(r["setname"]) or clean_name(os.path.basename(r["mra_path"])[:-4])
         dest = f"_Arcade/{folder}/{safe_name(base)}.mra"
         if dest in files:  # same file name from two sources: keep both, label the second
             dest = f"_Arcade/{folder}/{safe_name(base)} [{r['database']}].mra"

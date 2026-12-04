@@ -8,26 +8,26 @@ Full list: [`roms.csv`](roms.csv). Regenerated with every database build.
 
 | Status | Games | Meaning |
 | --- | --- | --- |
-| covered | 407 | Everything it needs comes with STinGer's ROM list |
-| parent only | 131 | Only the parent set is there (typical for Japanese versions). Works: the zips are merged sets, so the clone's files are inside (tested with 1941 Japan) |
-| partial | 52 | Some files are there, but not the game's own zip |
+| covered | 396 | Everything it needs comes with STinGer's ROM list |
+| parent only | 123 | Only the parent set is there (typical for Japanese versions). Works: the zips are merged sets, so the clone's files are inside (tested with 1941 Japan) |
+| partial | 44 | Some files are there, but not the game's own zip |
 | missing | 3 | Neither source has it: supply the zips yourself |
 | no zip listed | 10 | The MRA names no zip (homebrew or built-in) |
 
-Covered games by where their ROMs come from: Arcade ROMs DB 253, Ongo 136, both 9, decoryah 9.
+Covered games by where their ROMs come from: Arcade ROMs DB 243, Ongo 135, both 9, decoryah 9.
 
 ## By source
 
 | Source | covered | parent only | partial | missing | no zip listed |
 | --- | --- | --- | --- | --- | --- |
 | blackwine | 2 | 0 | 0 | 0 | 0 |
-| coinop | 8 | 4 | 4 | 0 | 0 |
+| coinop | 8 | 4 | 3 | 0 | 0 |
 | decoryah | 9 | 4 | 1 | 0 | 0 |
-| distribution | 215 | 59 | 19 | 3 | 10 |
+| distribution | 207 | 52 | 17 | 3 | 10 |
 | jlrh | 6 | 0 | 1 | 0 | 0 |
-| jotego | 29 | 24 | 13 | 0 | 0 |
+| jotego | 27 | 23 | 13 | 0 | 0 |
 | kuze | 13 | 6 | 1 | 0 | 0 |
-| ongo | 112 | 26 | 12 | 0 | 0 |
+| ongo | 111 | 26 | 7 | 0 | 0 |
 | shmupfan | 10 | 6 | 1 | 0 | 0 |
 | slopcore | 3 | 2 | 0 | 0 | 0 |
 
@@ -37,9 +37,7 @@ For games marked partial or missing. Put them in `games/mame/` on the SD card.
 The number is how many STinGer games use that zip.
 
 - `jtbeta.zip` (3)
-- `ktiger.zip` (3)
-- `ddonpachj.zip` (2)
-- `hishouza.zip` (2)
+- `ktiger.zip` (2)
 - `rayforce.zip` (2)
 - `/hbmame/brubber.zip` (1)
 - `/hbmame/dkong.zip` (1)
@@ -52,10 +50,10 @@ The number is how many STinGer games use that zip.
 - `buraiken.zip` (1)
 - `cfishing.zip` (1)
 - `chamburger.zip` (1)
-- `coinopkey.zip` (1)
 - `crazycop.zip` (1)
 - `csweetht.zip` (1)
 - `daisenpu.zip` (1)
+- `ddonpachj.zip` (1)
 - `ddpdojb.zip` (1)
 - `ddpdojblk.zip` (1)
 - `detatwin.zip` (1)
@@ -69,10 +67,10 @@ The number is how many STinGer games use that zip.
 - `garuka.zip` (1)
 - `gmahou.zip` (1)
 - `gunball.zip` (1)
+- `hishouza.zip` (1)
 - `karatedo.zip` (1)
 - `karatevs.zip` (1)
 - `labyrunr.zip` (1)
-- `mahoudai.zip` (1)
 - `makyosen.zip` (1)
 - `moegonta.zip` (1)
 - `popflamn.zip` (1)
@@ -82,9 +80,6 @@ The number is how many STinGer games use that zip.
 - `samesame2.zip` (1)
 - `sbagman2.zip` (1)
 - `scrambles.zip` (1)
-- `shippumd.zip` (1)
-- `slapfighb1.zip` (1)
 - `sncwgltd.zip` (1)
 - `sngkace.zip` (1)
-- `tigerhb2.zip` (1)
 - `trigon.zip` (1)

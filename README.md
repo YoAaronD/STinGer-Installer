@@ -143,7 +143,7 @@ The installer is what ties them together, staged so it never blocks the build:
 - [x] Update All installed through its official Downloader section
 - [x] Add-on tested on a MiSTercade V2 tate cab (Kyle, 2026-11-20): every database installs, folders and games work
 - [ ] Full install on a spare card (MiSTercade V2, then Heber): cores-only filters, menu straight in Arcade, survives Update All
-- [ ] Cleaner menu names (drop `[MD]`/`[CoC]` tags, date stamps)
+- [x] Cleaner menu names: trailing bracket tags (`[MD]`, `[v1.0]`, `[bl]`, chip numbers) dropped
 - [ ] Installer stage 1: Mr. Fusion remaster with the inis preloaded
 - [ ] Installer stage 2: STinGer's own Mr. Fusion fork with hardware detection and a display picker
 - [ ] More displays: tate CW, yoko, LCD tate
