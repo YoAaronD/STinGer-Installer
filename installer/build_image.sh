@@ -1,14 +1,16 @@
 #!/usr/bin/env bash
 # Build a STinGer install image from an official Mr. Fusion release.
 #
-#   installer/build_image.sh [flavor ...]        (default: mistercade-v2 mistercade-v1 regular)
+#   installer/build_image.sh [flavor ...]        (default: mistercade-v2 mistercade-v1 regular heber-ms2)
 #
-# Run from the repo root on Linux / WSL Ubuntu, after tools/build.sh has made build/flavors/.
-# Needs: sudo apt install -y p7zip-full mtools unzip zip curl python3-pil
+# Run on Linux / WSL Ubuntu. Uses the flavor files committed in flavors/ (tools/build.sh keeps them
+# current), so no source fetch is needed. Installs its own tools with apt if they're missing.
 #
 # What it changes, nothing else: Mr. Fusion's own Linux, partitioning and install steps are untouched.
 #   - release.7z on the MRFUSION partition gets the flavor's MiSTer.ini, downloader.ini and
 #     MiSTercade mapping drop-in, so the first boot lands on a STinGer setup
+#   - the MiSTer program and menu core in it are swapped for Distribution's current ones, so a fresh
+#     card knows today's MiSTer.ini options (Mr. Fusion's are older)
 #   - splash.png is replaced with STinGer's (installer/splash.txt holds its words)
 #
 # Env:
@@ -23,11 +25,13 @@ OUT=${OUT:-$ROOT/dist}
 WORK=$(mktemp -d)
 trap 'rm -rf "$WORK"' EXIT
 FLAVORS=("$@")
-[ ${#FLAVORS[@]} -eq 0 ] && FLAVORS=(mistercade-v2 mistercade-v1 regular)
+[ ${#FLAVORS[@]} -eq 0 ] && FLAVORS=(mistercade-v2 mistercade-v1 regular heber-ms2)
 
-for tool in 7z mcopy mdel mdir unzip zip python3; do
-  command -v $tool >/dev/null || { echo "missing $tool: sudo apt install -y p7zip-full mtools unzip zip python3-pil"; exit 1; }
-done
+if ! { command -v 7z && command -v mcopy && command -v unzip && command -v zip && command -v curl \
+       && python3 -c "import PIL"; } >/dev/null 2>&1; then
+  echo "installing tools (asks for your password once)"
+  sudo apt-get update -qq && sudo apt-get install -y -qq p7zip-full mtools unzip zip curl python3-pil
+fi
 
 # 1. the Mr. Fusion release
 if [ -z "${MRF_ZIP:-}" ]; then
@@ -62,10 +66,19 @@ mcopy -i "$BASE_IMG@@$OFFSET" ::/release.7z "$WORK/release.7z"
 7z x -y -bd -o"$WORK/release" "$WORK/release.7z" >/dev/null
 [ -d "$WORK/release/files" ] || { echo "unexpected release.7z layout (no files/)"; exit 1; }
 
+# 4. today's MiSTer program and menu core from Distribution
+for f in MiSTer menu.rbf; do
+  if [ -f "$WORK/release/files/$f" ]; then
+    curl -fsSL -o "$WORK/$f" "https://raw.githubusercontent.com/MiSTer-devel/Distribution_MiSTer/main/$f" \
+      && [ -s "$WORK/$f" ] && cp "$WORK/$f" "$WORK/release/files/$f" && echo "updated $f" \
+      || echo "couldn't fetch $f; keeping Mr. Fusion's"
+  else echo "note: release.7z has no files/$f; leaving it to the first update"; fi
+done
+
 mkdir -p "$OUT"
 for flavor in "${FLAVORS[@]}"; do
-  src=$ROOT/build/flavors/$flavor
-  [ -f "$src/downloader.ini" ] || { echo "no build/flavors/$flavor (run tools/build.sh first)"; exit 1; }
+  src=$ROOT/flavors/$flavor
+  [ -f "$src/downloader.ini" ] || { echo "no flavors/$flavor"; exit 1; }
   echo "== $flavor"
   img=$WORK/STinGer-$flavor.img
   cp "$BASE_IMG" "$img"

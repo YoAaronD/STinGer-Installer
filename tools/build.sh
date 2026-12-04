@@ -39,3 +39,6 @@ python3 -I tools/build_db.py data/picks.csv data build/db $SRC mad=$S/mad/Arcade
 
 # 7. per-hardware flavors (MiSTercade V2 / V1 / regular) into build/flavors/
 python3 -I tools/build_flavors.py $S build/flavors
+
+# keep a committed copy of the flavor files, for install images and manual installs
+rm -rf flavors && cp -r build/flavors flavors
