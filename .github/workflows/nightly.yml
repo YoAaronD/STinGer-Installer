@@ -1,0 +1,56 @@
+# Rebuild STinGer from its sources every night and publish it, so new games, renamed cores and
+# updated ROM hashes reach cards without anyone running the build. Holds the publish (and opens an
+# issue) when Core STGs loses games, which usually means an upstream rename the rules don't know.
+name: Nightly rebuild
+on:
+  schedule:
+    - cron: "17 9 * * *"   # 09:17 UTC, 2:17 am in Denver
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Publish even if Core STGs lost games"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  issues: write
+concurrency: nightly
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Git identity
+        run: |
+          git config --global user.name "STinGer nightly"
+          git config --global user.email "stinger-nightly@users.noreply.github.com"
+      - name: Fetch sources
+        run: bash tools/fetch_sources.sh
+      - name: Build
+        run: bash tools/build.sh
+      - name: Compare with what's published
+        id: check
+        run: |
+          git fetch -q --depth 1 origin db
+          git show FETCH_HEAD:full.json.zip > /tmp/published.zip
+          set +e
+          python3 -I tools/check_drops.py /tmp/published.zip build/db/full.json.zip /tmp/report.md
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+          cat /tmp/report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish
+        if: steps.check.outputs.code == '0' || (steps.check.outputs.code == '2' && inputs.force)
+        env:
+          STINGER_ROMS_TOKEN: ${{ secrets.STINGER_ROMS_TOKEN }}
+        run: bash tools/publish.sh
+      - name: Open an issue (publish held)
+        if: steps.check.outputs.code == '2' && !inputs.force
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Nightly rebuild held: Core STGs lost games"
+          if [ -z "$(gh issue list --state open --search "$title in:title" --json number --jq '.[].number')" ]; then
+            gh issue create --title "$title" --body-file /tmp/report.md
+          else
+            echo "issue already open"
+          fi
