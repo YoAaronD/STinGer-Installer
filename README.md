@@ -137,7 +137,7 @@ The installer is what ties them together, staged so it never blocks the build:
 - [x] Candidate list with Japanese-first version picking
 - [x] Upstream screen tags merged
 - [x] Downloader databases with filter tags (`db` branch): `db.json.zip` (add-on), `full.json.zip` (full install)
-- [ ] Nightly GitHub Action to rebuild and publish the database
+- [x] Nightly rebuild (`.github/workflows/nightly.yml`): refetches every source, rebuilds and publishes STinGer and STinGer-ROMs at 2:17 am Denver time. If Core STGs loses games (usually an upstream rename), it holds the publish and opens an issue instead.
 - [x] `MiSTer.ini` / `downloader.ini` templates for CCW CRT tate
 - [x] Hardware flavors: MiSTercade V2 / V1, Heber Multisystem² Arcade, regular
 - [x] Update All installed through its official Downloader section
