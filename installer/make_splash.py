@@ -40,7 +40,10 @@ def main(txt, out):
         d.text((x, 250), t, font=big, fill=c)
         x += d.textlength(t, font=big)
     d.rectangle([(W / 2 - 360, 450), (W / 2 + 360, 456)], fill=ACCENT)
-    centered(d, 520, headline, font(FONT, 64), FG)
+    size = 64  # shrink a long headline to fit the screen
+    while size > 32 and d.textlength(headline, font=font(FONT, size)) > W - 160:
+        size -= 2
+    centered(d, 520 + (64 - size) // 2, headline, font(FONT, size), FG)
     y = 640
     for l in rest:
         centered(d, y, l, font(FONT_REG, 36), DIM)
