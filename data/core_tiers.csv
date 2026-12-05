@@ -7,3 +7,7 @@ NMK16_Raphero,core,kuze's NMK16 family
 NMK16_Afega,core,kuze's NMK16 family (Afega line)
 SandScrp,core,Sand Scorpion
 TaitoGNET,core,shmupfan's Taito G-NET core - exceptions in overrides.csv
+NMK16_GunnailMD,core,NMK16 family (kuze's cores renamed with MD in Dec 2026)
+NMK16_Macross2MD,core,NMK16 family
+NMK16_RapheroMD,core,NMK16 family
+NMK16_AfegaMD,core,NMK16 family (Afega line)
