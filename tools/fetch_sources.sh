@@ -12,8 +12,9 @@ sparse_mras() {  # <dir> <repo url>
   else
     git -C "$dir" fetch -q --depth 1 origin && git -C "$dir" reset -q --soft FETCH_HEAD
   fi
-  git -C "$dir" sparse-checkout set --no-cone '/_Arcade/**/*.mra'
-  git -C "$dir" checkout -q HEAD -- . 2>/dev/null || git -C "$dir" checkout -q HEAD
+  # write the MRAs straight from git in one batched download (a checkout fetches per file)
+  rm -rf "$dir/_Arcade"
+  python3 -I tools/export_mras.py "$dir"
   # list core file names so core_check.py can tell which cores ship
   git -C "$dir" ls-tree -r --name-only HEAD | grep -i '_Arcade/cores/.*\.rbf$' | sed 's#.*/##; s/\.rbf$//' > "$dir/.rbf_list" || true
 }
