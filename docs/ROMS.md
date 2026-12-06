@@ -8,24 +8,24 @@ Full list: [`roms.csv`](roms.csv). Regenerated with every database build.
 
 | Status | Games | Meaning |
 | --- | --- | --- |
-| covered | 386 | Everything it needs comes with STinGer's ROM list |
-| parent only | 122 | Only the parent set is there (typical for Japanese versions). Works: the zips are merged sets, so the clone's files are inside (tested with 1941 Japan) |
-| partial | 45 | Some files are there, but not the game's own zip |
-| missing | 3 | Neither source has it: supply the zips yourself |
+| covered | 387 | Everything it needs comes with STinGer's ROM list |
+| parent only | 120 | Only the parent set is there (typical for Japanese versions). Works: the zips are merged sets, so the clone's files are inside (tested with 1941 Japan) |
+| partial | 46 | Some files are there, but not the game's own zip |
+| missing | 2 | Neither source has it: supply the zips yourself |
 | no zip listed | 10 | The MRA names no zip (homebrew or built-in) |
 
-Covered games by where their ROMs come from: Arcade ROMs DB 242, Ongo 134, decoryah 9, both 1.
+Covered games by where their ROMs come from: Arcade ROMs DB 243, Ongo 134, decoryah 9, both 1.
 
 ## By source
 
 | Source | covered | parent only | partial | missing | no zip listed |
 | --- | --- | --- | --- | --- | --- |
 | blackwine | 2 | 0 | 0 | 0 | 0 |
-| coinop | 8 | 3 | 3 | 0 | 0 |
+| coinop | 9 | 2 | 3 | 0 | 0 |
 | decoryah | 9 | 4 | 1 | 0 | 0 |
-| distribution | 206 | 52 | 18 | 3 | 10 |
+| distribution | 206 | 52 | 19 | 2 | 10 |
 | jlrh | 6 | 0 | 0 | 0 | 0 |
-| jotego | 27 | 24 | 15 | 0 | 0 |
+| jotego | 27 | 23 | 15 | 0 | 0 |
 | kuze | 3 | 5 | 0 | 0 | 0 |
 | ongo | 112 | 26 | 7 | 0 | 0 |
 | shmupfan | 10 | 6 | 1 | 0 | 0 |
@@ -39,13 +39,13 @@ The number is how many STinGer games use that zip.
 - `jtbeta.zip` (2)
 - `ktiger.zip` (2)
 - `rayforce.zip` (2)
-- `/hbmame/brubber.zip` (1)
 - `/hbmame/dkong.zip` (1)
 - `/sound/carnival.zip` (1)
 - `/sound/journey.zip` (1)
 - `/sound/pulsar.zip` (1)
 - `arkanoidj.zip` (1)
 - `arkatayt.zip` (1)
+- `bnjm.zip` (1)
 - `bronx.zip` (1)
 - `buraiken.zip` (1)
 - `cfishing.zip` (1)

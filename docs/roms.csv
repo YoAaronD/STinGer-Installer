@@ -25,10 +25,10 @@ _Core STGs,"Agent Super Bond (Super Cobra conversion, not encrypted)",superbona,
 _Core STGs,"Air Duel (Japan, M72 hardware)",airdueljm72,IremM72,distribution,parent only,Arcade ROMs DB,airdueljm72.zip | airduel.zip,airdueljm72.zip
 _Core STGs,Ajax (Japan),ajaxj,jtajax,jotego,parent only,Arcade ROMs DB,ajaxj.zip | ajax.zip,ajaxj.zip
 _Core STGs,Akuu Gallet (Japan),agalletj,CaveBanpresto,distribution,parent only,Arcade ROMs DB,agalletj.zip | agallet.zip,agalletj.zip
-_Core STGs,Alpha Mission,alphamis,SNK_TripleZ80,distribution,no zip listed,,,
 _Core STGs,Arbalester,arbalest,jtarblst,jotego,covered,Arcade ROMs DB,arbalest.zip,
 _Core STGs,"Ares no Tsubasa (Japan, rev. A)",lwingsja,jtsectnz,jotego,parent only,Arcade ROMs DB,lwingsja.zip | lwings.zip,lwingsja.zip
 _Core STGs,Argus,argus,Meathax_Argus,ongo,covered,Ongo,argus.zip,
+_Core STGs,Arian Mission,arian,SNK_TripleZ80,distribution,no zip listed,,,
 _Core STGs,Ashura Blaster (Japan),ashuraj,TaitoB,ongo,parent only,Ongo,ashuraj.zip | ashura.zip,ashuraj.zip
 _Core STGs,ASO,aso,SNK_TripleZ80,distribution,no zip listed,,,
 _Core STGs,B-Wings (Japan new Ver.),bwings,Meathax_DataEastLiberation,ongo,covered,Ongo,bwings.zip,
@@ -48,7 +48,7 @@ _Core STGs,Daioh,daioh,ppriest_Seta,ongo,covered,Ongo,daioh.zip,
 _Core STGs,Daisenpu (Japan),daisenpu,jttaitox,jotego,partial,Arcade ROMs DB,daisenpu.zip | twinhawk.zip | cchip.zip | jtbeta.zip,daisenpu.zip | jtbeta.zip
 _Core STGs,Dangerous Seed (Japan),dangseed,jtshouse,jotego,covered,Arcade ROMs DB,dangseed.zip,
 _Core STGs,"Dangun Feveron (Japan, 98-09-17 VER.)",dfeveron,cave,distribution,partial,Arcade ROMs DB,dfeveron.zip | feversos.zip,dfeveron.zip
-_Core STGs,"Detana!! Twin Bee (Japan, version J)",detatwin,jtriders,jotego,partial,Ongo,detatwin.zip | blswhstl.zip,detatwin.zip
+_Core STGs,"Detana!! Twin Bee (Japan, version J)",detatwin,jtriders,jotego,partial,Arcade ROMs DB,detatwin.zip | blswhstl.zip,detatwin.zip
 _Core STGs,"DoDonPachi (Japan, 1997 2-5 Master Ver.)",ddonpachj,cave,distribution,parent only,Arcade ROMs DB,ddonpachj.zip | ddonpach.zip,ddonpachj.zip
 _Core STGs,"DoDonPachi Dai-Fukkatsu Black Label (Japan, 2010-1-18 BLACK LABEL)",dfkbl,ikacore_CV1k,ongo,covered,Ongo,dfkbl.zip,
 _Core STGs,"DoDonPachi Dai-Fukkatsu Ver 1.0 (Japan, 2008-05-16 MASTER VER)",ddpdfk10,ikacore_CV1k,ongo,parent only,Ongo,ddpdfk10.zip | ddpdfk.zip,ddpdfk10.zip
@@ -61,7 +61,7 @@ _Core STGs,"DoDonPachi SaiDaiOuJou (Japan, 2012- 4-20)",ddpsdoj,ikacore_CV1k,ong
 _Core STGs,Dog Fight,dogfight,Vastar,distribution,covered,Arcade ROMs DB,dogfight.zip,
 _Core STGs,Dogyuun,dogyuun,Dogyuun,slopcore,covered,Ongo,dogyuun.zip,
 _Core STGs,DonPachi (Japan),donpachij,cave,distribution,parent only,Arcade ROMs DB,donpachij.zip | donpachi.zip,donpachij.zip
-_Core STGs,"Double Wings (World, Set 2)",dblewinga,dblewing,coinop,parent only,Arcade ROMs DB,dblewinga.zip | dblewing.zip,dblewinga.zip
+_Core STGs,"Double Wings (World, Set 1)",dblewing,dblewing,coinop,covered,Arcade ROMs DB,dblewing.zip,
 _Core STGs,Dr. Toppel's Tankentai (Japan),drtoppelj,jtkiwi,jotego,parent only,Arcade ROMs DB,drtoppelj.zip | drtoppel.zip,drtoppelj.zip
 _Core STGs,Dragon Blaze,dragnblz,PsikyoSH2,distribution,covered,Arcade ROMs DB,dragnblz.zip,
 _Core STGs,"Dragon Saber (Japan, Rev B)",dsaberj,NamcoS2_STD,kuze,parent only,Ongo,dsaberj.zip | dsaber.zip | namcoc65.zip,dsaberj.zip
@@ -176,6 +176,7 @@ _Core STGs,Strikers 1945 (Japan - World),s1945a,Psikyo,distribution,parent only,
 _Core STGs,Strikers 1945 II,s1945ii,PsikyoSH2,distribution,covered,Arcade ROMs DB,s1945ii.zip,
 _Core STGs,Strikers 1945 III,s1945iii,PsikyoSH2,distribution,covered,Arcade ROMs DB,s1945iii.zip,
 _Core STGs,Super Cobra,scobra,scramble,distribution,covered,Arcade ROMs DB,scobra.zip,
+_Core STGs,Super Xevious,sxevious,xevious,distribution,covered,Arcade ROMs DB,sxevious.zip | xevious.zip | namco50.zip | namco51.zip | namco54.zip,
 _Core STGs,Super Zaxxon (315-5013),szaxxon,zaxxon,distribution,covered,Arcade ROMs DB,szaxxon.zip,
 _Core STGs,Super-X (NTC),superx,dooyong,shmupfan,covered,Ongo,superx.zip,
 _Core STGs,Tac-Scan,tacscan,SegaG80V,distribution,covered,Arcade ROMs DB,tacscan.zip,
@@ -201,7 +202,7 @@ _Core STGs,Vanguard (Japan),vanguardj,SNK6502,distribution,parent only,Arcade RO
 _Core STGs,Vapor Trail - Hyper Offence Formation (US),vaportrau,vaportra_mister,coinop,parent only,Arcade ROMs DB,vaportrau.zip | vaportra.zip,vaportrau.zip
 _Core STGs,"Vapor Trail - Hyper Offence Formation (World, Rev. 1)",vaportra,vaportra_mister,coinop,covered,Arcade ROMs DB,vaportra.zip,
 _Core STGs,Varia Metal,vmetal,metro,decoryah,covered,decoryah,vmetal.zip,
-_Core STGs,Varth Operation Thunderstorm (Japan Resale Ver. 920714),varthjr,jtcps1,jotego,parent only,Arcade ROMs DB,varthjr.zip | varth.zip,varthjr.zip
+_Core STGs,Varth Operation Thunderstorm (Japan 920714),varthj,jtcps1,jotego,parent only,Arcade ROMs DB,varthj.zip | varth.zip,varthj.zip
 _Core STGs,Vasara 2 (set 1),vasara2,Meathax_SSV,ongo,covered,Ongo,vasara2.zip,
 _Core STGs,Vasara,vasara,Meathax_SSV,ongo,covered,Ongo,vasara.zip,
 _Core STGs,Vastar,vastar,Vastar,distribution,covered,Arcade ROMs DB,vastar.zip,
@@ -212,7 +213,6 @@ _Core STGs,War of Aero - Project MEIOU,wrofaero,ppriest_Seta,ongo,covered,Ongo,w
 _Core STGs,Wild Western,wwestern,TaitoSJ,distribution,covered,Arcade ROMs DB,wwestern.zip,
 _Core STGs,Wivern Wings,wivernwg,ppriest_Vamphalf,ongo,covered,Ongo,wivernwg.zip,
 _Core STGs,Wonder Planet (Japan),wndrplnt,jtkarnov,jotego,covered,Arcade ROMs DB,wndrplnt.zip,
-_Core STGs,Xevious,xevious,xevious,distribution,covered,Arcade ROMs DB,xevious.zip | namco50.zip | namco51.zip | namco54.zip,
 _Core STGs,XII Stag (V2.01J),xiistag,TaitoGNET,shmupfan,covered,Ongo,coh3002t.zip | gnet_xiistag.zip,
 _Core STGs,XX Mission,xxmissio,UPLFramebuffer,distribution,covered,Arcade ROMs DB,xxmissio.zip,
 _Core STGs,Zing Zing Zip (World) - Zhen Zhen Ji Pao (China),zingzip,ppriest_Seta,ongo,covered,Ongo,zingzip.zip,
@@ -249,7 +249,7 @@ _Other Shooting Games/_Fixed Screen Shooting,Radar Scope (rev. D),radarscp,donke
 _Other Shooting Games/_Fixed Screen Shooting,Repulse,repulse,Kyugo,distribution,covered,Arcade ROMs DB,repulse.zip,
 _Other Shooting Games/_Fixed Screen Shooting,Satan Of Saturn,satansat,SNK6502,distribution,covered,Arcade ROMs DB,satansat.zip,
 _Other Shooting Games/_Fixed Screen Shooting,Satan's Hollow (Set 1),shollow,mcr2,distribution,covered,Arcade ROMs DB,shollow.zip,
-_Other Shooting Games/_Fixed Screen Shooting,Saturn,saturnzi,BluePrint,distribution,covered,Arcade ROMs DB,blueprnt.zip | saturnzi.zip,
+_Other Shooting Games/_Fixed Screen Shooting,Saturn,saturnzi,BluePrint,distribution,covered,Arcade ROMs DB,saturnzi.zip,
 _Other Shooting Games/_Fixed Screen Shooting,SF-HiSplitter (set 1),highsplt,Meathax_Nintendo8080,ongo,covered,Ongo,highsplt.zip,
 _Other Shooting Games/_Fixed Screen Shooting,Sheriff,sheriff,Meathax_Nintendo8080,ongo,covered,Ongo,sheriff.zip,
 _Other Shooting Games/_Fixed Screen Shooting,Slither,slither,Qix,distribution,covered,Arcade ROMs DB,slither.zip,
@@ -342,7 +342,7 @@ _Other Vertical Games,Bowl-O-Rama (Rev 1.0),bowlrama,Gm0rk_ITech8,ongo,covered,O
 _Other Vertical Games,Breakout (TTL),breakout,breakout,distribution,no zip listed,,,
 _Other Vertical Games,"Brick Zone (v6.0, Joystick)",brickzn,Meathax_Suna8bit,ongo,covered,Ongo,brickzn.zip,
 _Other Vertical Games,Bronx (bootleg of Cycle Shooting),bronx,jtflstory,jotego,partial,Arcade ROMs DB,bronx.zip | cyclshtg.zip,bronx.zip
-_Other Vertical Games,Bump 'n' Jump Reverse Mod - HBMame,bnjr,burningrubber,distribution,missing,,/hbmame/brubber.zip,/hbmame/brubber.zip
+_Other Vertical Games,Bump 'n' Jump (Midway),bnjm,burningrubber,distribution,partial,Arcade ROMs DB,brubber.zip | bnjm.zip,bnjm.zip
 _Other Vertical Games,Burnin Rubber (Japan) (DECO),cburnrubj,DECOCassette,distribution,parent only,Arcade ROMs DB,decocass.zip | cburnrub.zip | cburnrubj.zip,cburnrubj.zip
 _Other Vertical Games,Calipso,calipso,scramble,distribution,covered,Arcade ROMs DB,calipso.zip,
 _Other Vertical Games,Capcom Bowling (set 1),capbowl,Gm0rk_ITech8,ongo,covered,Ongo,capbowl.zip,
@@ -352,7 +352,7 @@ _Other Vertical Games,"Circus Charlie (level select, set 1)",circusc,jtcircus,jo
 _Other Vertical Games,Colony 7 (Set 1),colony7,defender,distribution,covered,Arcade ROMs DB,colony7.zip,
 _Other Vertical Games,Complex X,complexx,Qix,distribution,covered,Arcade ROMs DB,complexx.zip,
 _Other Vertical Games,Congo Bongo,congo,CongoBongo,distribution,covered,Arcade ROMs DB,congo.zip,
-_Other Vertical Games,"Contra (Japan, set 2)",contraj1,jtcontra,jotego,parent only,Arcade ROMs DB,contraj1.zip | contra.zip,contraj1.zip
+_Other Vertical Games,"Contra (Japan, set 1)",contraj,jtcontra,jotego,parent only,Arcade ROMs DB,contraj.zip | contra.zip,contraj.zip
 _Other Vertical Games,Cosmo Police Galivan (12-26-1985),galivan,galivan,distribution,covered,Arcade ROMs DB,galivan.zip,
 _Other Vertical Games,Cosmos,cosmos,bazset_CVS,ongo,covered,Ongo,cosmos.zip,
 _Other Vertical Games,Crazy Balloon,crbaloon,crazyballoon,distribution,covered,Arcade ROMs DB,crbaloon.zip,
@@ -396,7 +396,7 @@ _Other Vertical Games,"Gals Panic (unprotected, ver. 2.0)",galpanic,jtgals,joteg
 _Other Vertical Games,Ganbare! Gonta!! 2 - Party Time Gonta the Diver II (Japan Release),gangonta,Deco156Simple,distribution,partial,Arcade ROMs DB,gangonta.zip | prtytime.zip,gangonta.zip
 _Other Vertical Games,Ghox (Joystick),ghoxj,Ghox,slopcore,parent only,Ongo,ghoxj.zip | ghox.zip,ghoxj.zip
 _Other Vertical Games,Gold Bug,goldbug,bazset_CVS,ongo,covered,Ongo,goldbug.zip,
-_Other Vertical Games,Grasspin,grasspin,BluePrint,distribution,covered,Arcade ROMs DB,blueprnt.zip | grasspin.zip,
+_Other Vertical Games,Grasspin,grasspin,BluePrint,distribution,covered,Arcade ROMs DB,grasspin.zip,
 _Other Vertical Games,"Grobda (W, New Ver.)",grobda,druaga,distribution,covered,Arcade ROMs DB,grobda.zip,
 _Other Vertical Games,"Guerrilla War (FF, SNK, 1987)",gwar,ffgwar,jlrh,covered,Ongo,gwar.zip,
 _Other Vertical Games,Gunbarich,gnbarich,PsikyoSH2,distribution,covered,Arcade ROMs DB,gnbarich.zip,
@@ -468,7 +468,6 @@ _Other Vertical Games,Pac-Man Plus,pacplus,pacman,distribution,covered,Arcade RO
 _Other Vertical Games,Pac-Mania (Japan),pacmaniaj,jtshouse,jotego,parent only,Arcade ROMs DB,pacmaniaj.zip | pacmania.zip,pacmaniaj.zip
 _Other Vertical Games,Pairs Love,pairlove,ppriest_Seta,ongo,covered,Ongo,pairlove.zip,
 _Other Vertical Games,Party Time Gonta the Diver II - Ganbare! Gonta!! 2 (World Release),prtytime,Deco156Simple,ongo,covered,Arcade ROMs DB,prtytime.zip,
-_Other Vertical Games,"Passing Shot (Japan, 4 Players) (FD1094 317-0070)",passshtj,jts16b,jotego,parent only,Arcade ROMs DB,passshtj.zip | passsht.zip,passshtj.zip
 _Other Vertical Games,"Peggle (Joystick, v1.0)",peggle,Gm0rk_ITech8,ongo,covered,Ongo,peggle.zip,
 _Other Vertical Games,"Pengo (Set 1, Rev C)",pengo,pengo,distribution,covered,Arcade ROMs DB,pengo.zip,
 _Other Vertical Games,Performan (Japan),perfrman,Performan,distribution,covered,Arcade ROMs DB,perfrman.zip,
