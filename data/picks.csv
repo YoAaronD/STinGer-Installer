@@ -336,6 +336,7 @@ Wonder Planet (Japan),core,native,confirmed by DB tags,ccw,yes,jtkarnov,ships wi
 XII Stag (V2.01J 2002/6/26),core,native,,ccw,unknown,TaitoGNET,ships with databases,shmupfan,,no region in name,1,2002,Triangle Service,Shooter,xiistag,_Arcade/XII Stag (V2.01J).mra
 XX Mission,core,flip setting,,cw,yes,UPLFramebuffer,ships with databases,distribution,,World (no Japanese set),0,1986,UPL,Shooter,xxmissio,_Arcade/XX Mission.mra
 "Zero Gunner (Japan, Model 2B)",core,horizontal? (no rotation tag): scaler rotation only,,horizontal?,unknown,Model2B,ships with databases,ongo,,Japan,5,1997,Psikyo,Shooter,zerogunj,"_Arcade/_alternatives/_Zero Gunner/Zero Gunner (Japan, Model 2B).mra"
+Zero Gunner 2,core,horizontal? (no rotation tag): scaler rotation only,,horizontal?,unknown,NaomiDV1,ships with databases,decoryah,,no region in name,0,,,,zerogu2,_Arcade/_Decoryah/_Naomi/Zero Gunner 2.mra
 Zero Wing (1P Set),core,horizontal: scaler rotation only,,horizontal,unknown,zerowing_mister,ships with databases,coinop,,Japan,2,1989,Toaplan,Shooter - Flying Horizontal,zerowing1,_Arcade/_alternatives/_Zero Wing/Zero Wing (1P Set).mra
 Zing Zing Zip (World) / Zhen Zhen Ji Pao (China?),core,native,,ccw,yes,ppriest_Seta,ships with databases,ongo,,World (no Japanese set),0,1992,Allumer / Tecmo,Arcade,zingzip,_Arcade/Zing Zing Zip (World) - Zhen Zhen Ji Pao (China).mra
 Astro Fantasia,fixed,native,confirmed by DB tags,ccw,unknown,DECOCassette,ships with databases,distribution,,no region in name,0,1981,Data East,Shooter - Gallery,castfant,_Arcade/Astro Fantasia (DECO).mra
@@ -592,6 +593,7 @@ DECO Widel Multigame,other,native,confirmed by DB tags,ccw,unknown,DECOCassette,
 Dig Dug,other,flip setting,CONFLICT: DB tags say CW tate only,cw,yes,digdug,ships with databases,distribution,,no region in name,6,1982,Namco,Maze - Digging,digdug,_Arcade/Dig Dug (Rev 2).mra
 Dig Dug II,other,flip setting,confirmed by DB tags,cw,yes,druaga,ships with databases,distribution,,no region in name,1,1985,Namco,Maze - Collect,digdug2,_Arcade/Dig Dug II (New Ver).mra
 Digger (CVS),other,"vertical, direction unknown",,vertical?,unknown,bazset_CVS,ships with databases,ongo,,no region in name,0,1982,Century Electronics,Arcade,diggerc,_Arcade/Digger (CVS).mra
+DoDonPachi Dai-Ou-Jou - Blue Label Arrange,other,"vertical, direction unknown",,vertical?,unknown,IGSPGM,ships with databases,ongo,,no region in name,0,,,,ddpdojblue,_Arcade/DoDonPachi Dai-Ou-Jou - Blue Label Arrange.mra
 Dolmen,other,horizontal: scaler rotation only,,horizontal,unknown,NMK16_GunnailMD,ships with databases,distribution,kuze,no region in name,3,1995,Afega,Shooter,dolmen,_Arcade/Dolmen [MD].mra
 Donkey Kong Jr. (Japan),other,flip setting,,cw,yes,donkeykongjunior,ships with databases,distribution,,Japan,1,1982,Nintendo,Platform - Run Jump,dkongjrj,_Arcade/_alternatives/_Donkey Kong Junior/Donkey Kong Jr. (Japan).mra
 Dorodon,other,native,confirmed by DB tags,ccw,no,ladybug,ships with databases,distribution,,no region in name,1,1982,UPL,Maze - Collect,dorodon,_Arcade/Dorodon (Set 1).mra
