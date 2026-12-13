@@ -84,7 +84,7 @@ Defender,core,horizontal: scaler rotation only,,horizontal,unknown,defender,ship
 "DoDonPachi Dai-Ou-Jou Tamashii (V201, China)",core,"vertical, direction unknown",,vertical?,unknown,PGM2,ships with databases,ongo,decoryah,no region in name,1,2010,IGS / Cave (Tong Li Animation license),,ddpdojt,"_Arcade/DoDonPachi Dai-Ou-Jou Tamashii (V201, China).mra"
 "DoDonPachi II (Japan, ver. 102)",core,native,,ccw,unknown,IGSPGM,ships with databases,distribution,,Japan,17,,,,ddp2j,"_Arcade/_alternatives/_DoDonPachi II - Bee Storm/DoDonPachi II (Japan, ver. 102).mra"
 "DoDonPachi SaiDaiOuJou (Japan, 2012/ 4/20)",core,native,,ccw,unknown,ikacore_CV1k,NOT in any database - install separately,ongo,,Japan,1,2012,Cave,Shooter,ddpsdoj,"_Arcade/_Cave CV1000/DoDonPachi SaiDaiOuJou (Japan, 2012- 4-20).mra"
-Dog Fight,core,native,,ccw,no,Vastar,ships with databases,distribution,,World (no Japanese set),1,1983,Orca / Thunderbolt,Shooter,dogfight,_Arcade/Dog Fight.mra
+Dog Fight,core,native,,ccw,yes,Vastar,ships with databases,distribution,,World (no Japanese set),1,1983,Orca / Thunderbolt,Shooter,dogfight,_Arcade/Dog Fight.mra
 Dogyuun,core,native,,ccw,yes,Dogyuun,ships with databases,slopcore,,no region in name,3,1992,Toaplan,Shoot'em up,dogyuun,_Arcade/_Slop Cores/Dogyuun.mra
 DonPachi (Japan),core,native,,ccw,yes,cave,ships with databases,distribution,,Japan,4,1995,CAVE,Shooter - Flying Vertical,donpachij,_Arcade/_alternatives/_DonPachi/DonPachi (Japan).mra
 Double Wings (World),core,UPSIDE DOWN (no flip known),confirmed by DB tags,cw,unknown,dblewing,ships with databases,coinop,,World (no Japanese set),2,1993,Mitchell,Shooter - Flying Vertical,dblewing,"_Arcade/_alternatives/_Double Wings/Double Wings (World, Set 1).mra"
@@ -285,7 +285,7 @@ Tac/Scan,core,native,confirmed by DB tags,ccw,unknown,SegaG80V,ships with databa
 Task Force Harrier,core,native,,ccw,unknown,NMK16_GunnailMD,ships with databases,distribution,kuze,no region in name,5,1989,UPL,Shooter,tharrier,_Arcade/Task Force Harrier [MD].mra
 Terra Cresta (YM3526 set 1),core,native,confirmed by DB tags,ccw,yes,TerraCrestaMD,ships with databases,distribution,"coinop,ongo",no region in name,8,1985,Nichibutsu,Shooter - Flying Vertical,terracre,_Arcade/Terra Cresta (YM3526 set 1) [MD].mra
 Terra Force (Japan),core,horizontal: scaler rotation only,,horizontal,yes,ArmedFMD,ships with databases,distribution,coinop,Japan,8,1987,Nichibutsu Japan,Shooter - Flying,terrafj,_Arcade/_alternatives/_Terra Force/Terra Force (Japan) [MD].mra
-The Bounty,core,horizontal: scaler rotation only,,horizontal,no,Vastar,ships with databases,distribution,,World (no Japanese set),0,1982,Orca,Shooter,bounty,_Arcade/The Bounty.mra
+The Bounty,core,horizontal: scaler rotation only,,horizontal,yes,Vastar,ships with databases,distribution,,World (no Japanese set),0,1982,Orca,Shooter,bounty,_Arcade/The Bounty.mra
 The Game Paradise - Master of Shooting! / Game Tengoku - The Game Paradise (ver 1.0),core,native,,ccw,unknown,ppriest_JalecoMS32,ships with databases,ongo,,no region in name,0,1995,Jaleco,,gametngk,_Arcade/The Game Paradise - Master of Shooting! - Game Tengoku - The Game Paradise (ver 1.0).mra
 "The Great Ragtime Show (Japan v1.5, 92.12.07)",core,horizontal: scaler rotation only,,horizontal,yes,BoogieWings,ships with databases,distribution,coinop,Japan,9,1992,Data East Corporation,Shooter - Misc. Horizontal,ragtime,"_Arcade/_alternatives/_Boogie Wings/The Great Ragtime Show (Japan v1.5, 92.12.07).mra"
 The Last Day (set 1),core,native,,ccw,yes,dooyong,ships with databases,shmupfan,,no region in name,2,1990,Dooyong,,lastday,_Arcade/The Last Day (set 1).mra
@@ -323,7 +323,7 @@ Varia Metal,core,flip setting,,cw,yes,metro,ships with databases,decoryah,,no re
 Varth: Operation Thunderstorm (Japan 920714),core,native,confirmed by DB tags,ccw,yes,jtcps1,ships with databases,jotego,coinop,Japan,9,1992,Capcom,Shooter - Flying Vertical,varthj,_Arcade/_alternatives/_Varth Operation Thunderstorm/Varth Operation Thunderstorm (Japan 920714).mra
 Vasara,core,native,,ccw,yes,Meathax_SSV,ships with databases,ongo,,no region in name,0,2000,Visco,,vasara,_Arcade/Vasara.mra
 Vasara 2 (set 1),core,native,,ccw,yes,Meathax_SSV,ships with databases,ongo,,no region in name,0,2001,Visco,,vasara2,_Arcade/Vasara 2 (set 1).mra
-Vastar,core,native,CONFLICT: DB tags say CW tate only,ccw,no,Vastar,ships with databases,distribution,,World (no Japanese set),4,1983,Orca (Sesame Japan license),Shooter - Flying Vertical,vastar,_Arcade/Vastar.mra
+Vastar,core,flip setting,CONFLICT: DB tags say CW tate only,cw,yes,Vastar,ships with databases,distribution,,World (no Japanese set),3,1983,Orca (Sesame Japan license),Shooter - Flying Vertical,vastar,_Arcade/Vastar.mra
 Vimana (Japan),core,native or flip setting,settled by DB tags,vertical?,yes,vimana,ships with databases,coinop,,Japan,2,1991,Toaplan,Shooter - Flying Vertical,vimanaj,_Arcade/Vimana (Japan).mra
 Viper Phase 1 (Japan),core,flip setting,,cw,yes,SeibuSPI,ships with databases,ongo,,Japan,11,1995,Seibu Kaihatsu,Shooter,viprp1oj,_Arcade/_alternatives/_Viper Phase 1/Viper Phase 1 (Japan).mra
 Vulgus (Japan?),core,native,confirmed by DB tags,ccw,yes,jt1942,ships with databases,jotego,,Japan,3,1984,Capcom,Shooter - Flying Vertical,vulgusj,_Arcade/_alternatives/_Vulgus/Vulgus (Japanx).mra
@@ -374,6 +374,7 @@ Moon Quasar,fixed,flip setting,confirmed by DB tags,cw,yes,galaxian,ships with d
 Nebula,fixed,native,confirmed by DB tags,ccw,unknown,DECOCassette,ships with databases,distribution,,no region in name,0,1981,Data East,Shooter - Gallery,cnebula,_Arcade/Nebula (DECO).mra
 Night Star,fixed,native,confirmed by DB tags,ccw,unknown,DECOCassette,ships with databases,distribution,,no region in name,1,1983,Data East,Shooter - Gallery,cnightst,_Arcade/Night Star (DECO).mra
 Phoenix,fixed,UPSIDE DOWN (no flip known),,cw,no,phoenix,ships with databases,distribution,,Japan,25,1980,Amstar,Shooter - Gallery,phoenixj,_Arcade/_alternatives/_Phoenix/Phoenix (Taito Japan).mra
+Planet Probe,fixed,flip setting,CONFLICT: DB tags say CW tate only,cw,yes,Vastar,ships with databases,distribution,,World (no Japanese set),0,1985,Crux / Kyugo?,Shooter - Gallery,pprobe,_Arcade/Planet Probe.mra
 Pleiads (Tehkan),fixed,flip setting,confirmed by DB tags,cw,yes,phoenix,ships with databases,distribution,,no region in name,7,1981,Tehkan,Shooter - Gallery,pleiads,_Arcade/Pleiads (Tehkan).mra
 Polaris (latest version),fixed,native,confirmed by DB tags,ccw,yes,spaceinvaders,ships with databases,distribution,,no region in name,0,1980,Taito,Shooter - Gallery,polaris,_Arcade/Polaris.mra
 Radar Scope (rev. D),fixed,flip setting,settled by DB tags (core has a flip),cw,unknown,donkeykong,ships with databases,distribution,,no region in name,1,1980,Nintendo,Shooter - Gallery,radarscp,_Arcade/Radar Scope (rev. D).mra
@@ -431,7 +432,7 @@ Splat!,multidirectional,horizontal: scaler rotation only,,horizontal,unknown,rob
 Star Castle [rev 3],multidirectional,horizontal: scaler rotation only,,horizontal,unknown,StarCastle,ships with databases,distribution,,no region in name,0,1980,Cinematronics,Shooter - Multi-directional,starcas,_Arcade/Star Castle.mra
 Star Guards,multidirectional,horizontal: scaler rotation only,,horizontal,unknown,mcr3mono,ships with databases,distribution,,no region in name,0,1987,Bally,Shooter - Field,stargrds,_Arcade/Star Guards.mra
 Swat,multidirectional,native,confirmed by DB tags,ccw,no,segasys1,ships with databases,distribution,,no region in name,0,1984,Sega,Shooter - Field,swat,_Arcade/Swat (315-5048).mra
-The Percussor,multidirectional,native,,ccw,no,Vastar,ships with databases,distribution,,World (no Japanese set),0,1981,Orca,Shooter,percuss,_Arcade/The Percussor.mra
+The Percussor,multidirectional,native,,ccw,yes,Vastar,ships with databases,distribution,,World (no Japanese set),0,1981,Orca,Shooter,percuss,_Arcade/The Percussor.mra
 Time Pilot,multidirectional,UPSIDE DOWN (no flip known),confirmed by DB tags,cw,no,timepilot,ships with databases,distribution,,no region in name,3,1982,Konami,Shooter - Field,timeplt,_Arcade/Time Pilot.mra
 Time Pilot '84,multidirectional,UPSIDE DOWN (no flip known),confirmed by DB tags,cw,no,TimePilot84,ships with databases,distribution,,no region in name,2,1984,Konami,Shooter - Field,tp84,_Arcade/Time Pilot '84 (Set 1).mra
 Total Carnage (rev LA1 03/10/92),multidirectional,horizontal: scaler rotation only,,horizontal,unknown,Gm0rk_Midway-Y-Unit,ships with databases,ongo,,no region in name,3,1992,Midway,Shooter - Walking,totcarn,_Arcade/Total Carnage (rev LA1 03-10-92).mra
@@ -440,7 +441,7 @@ Victory,multidirectional,native,confirmed by DB tags,ccw,yes,galaxian,ships with
 Vortex,multidirectional,native,confirmed by DB tags,ccw,yes,spaceinvaders,ships with databases,distribution,,no region in name,0,1980,Zilec Electronics,Shooter - Field,vortex,_Arcade/Vortex.mra
 Wacko,multidirectional,horizontal: scaler rotation only,,horizontal,unknown,mcr2,ships with databases,distribution,,no region in name,0,1983,Bally,Shooter - Field,wacko,_Arcade/Wacko.mra
 Zektor (revision B),multidirectional,horizontal: scaler rotation only,,horizontal,unknown,SegaG80V,ships with databases,distribution,,no region in name,0,1982,Sega,Shooter - Field,zektor,_Arcade/Zektor (revision B).mra
-Zodiack,multidirectional,native,,ccw,no,Vastar,ships with databases,distribution,,World (no Japanese set),0,1983,"Orca (Esco Trading Co., Inc. license)",Shooter,zodiack,_Arcade/Zodiack.mra
+Zodiack,multidirectional,native,,ccw,yes,Vastar,ships with databases,distribution,,World (no Japanese set),0,1983,"Orca (Esco Trading Co., Inc. license)",Shooter,zodiack,_Arcade/Zodiack.mra
 Assault Plus (Japan),overhead,UPSIDE DOWN (no flip known),,cw,unknown,NamcoS2_STD,ships with databases,kuze,,Japan,2,1988,Namco,Arcade,assaultp,_Arcade/_alternatives/_Assault/Assault Plus (Japan).mra
 "Aurail (set 1, Japan) (FD1089A 317-0167)",overhead,horizontal: scaler rotation only,,horizontal,n/a,jts16b,ships with databases,jotego,,Japan,2,1990,Sega / Westone,Shooter - Driving Vertical,aurailj,"_Arcade/_alternatives/_Aurail/Aurail (set 1, Japan) (FD1089A 317-0167).mra"
 Battle Field (Japan),overhead,flip setting,,cw,yes,Alpha68kMD,ships with databases,distribution,coinop,Japan,5,1987,Alpha Denshi Co. (SNK license),Shooter - Walking,btlfield,_Arcade/_alternatives/_Time Soldiers/Battle Field (Japan) [MD].mra
@@ -647,7 +648,7 @@ Joust 2 - Survival of the Fittest (revision 2),other,native,confirmed by DB tags
 Jump Shot,other,flip setting,confirmed by DB tags,cw,yes,pacman,ships with databases,distribution,,no region in name,1,1985,Bally,Sports - Basketball,jumpshot,_Arcade/Jump Shot.mra
 Jumping Jack,other,native,,ccw,yes,Meathax_DoCastle,ships with databases,ongo,,World (no Japanese set),0,1984,Universal,Platform,jjack,_Arcade/Jumping Jack.mra
 Kageki (Japan),other,flip setting,confirmed by DB tags,cw,yes,jtkiwi,ships with databases,jotego,,Japan,3,1988,Kaneko / Taito Corporation,Fighter - Versus,kagekij,_Arcade/_alternatives/_Kageki/Kageki (Japan).mra
-Kangaroo,other,UPSIDE DOWN (no flip known),confirmed by DB tags,cw,no,Kangaroo,ships with databases,distribution,,World (no Japanese set),3,1982,Sun Electronics,Platform - Fighter,kangaroo,_Arcade/Kangaroo.mra
+Kangaroo,other,flip setting,CONFLICT: DB tags say CW tate only,cw,yes,Kangaroo,ships with databases,distribution,,World (no Japanese set),3,1982,Sun Electronics,Platform - Fighter,kangaroo,_Arcade/Kangaroo.mra
 Karate Dou (Japan),other,flip setting,confirmed by DB tags,cw,yes,jtkchamp,ships with databases,jotego,,Japan,5,1984,Data East Corporation,Fighter - Versus,karatedo,_Arcade/_alternatives/_Karate Champ/Karate Dou (Japan).mra
 Kick,other,UPSIDE DOWN (no flip known),confirmed by DB tags,cw,no,mcr1,ships with databases,distribution,,no region in name,2,1980,Midway,Ball & Paddle - Jump and Touch,kick,_Arcade/Kick.mra
 Kicker,other,flip setting,confirmed by DB tags,cw,yes,jtkicker,ships with databases,jotego,,World (no Japanese set),1,1985,Konami,Platform - Fighter,kicker,_Arcade/Kicker.mra
@@ -674,7 +675,7 @@ Maze of Flott (Japan),other,"vertical, direction unknown",,vertical?,yes,TaitoAs
 Mega Zone (unknown version 2),other,UPSIDE DOWN (no flip known),,cw,unknown,jtmzone,ships with databases,jotego,,World (no Japanese set),5,1983,Konami,,megazoneb,_Arcade/_alternatives/_Mega Zone/Mega Zone (unknown version 2).mra
 Megumi Rescue (Japan),other,UPSIDE DOWN (no flip known),confirmed by DB tags,cw,unknown,SMS,ships with databases,distribution,,Japan,0,1987,Sega / Exa,Ball & Paddle - Jump and Touch,megrescu,_Arcade/Megumi Rescue (Japan).mra
 Moeyo Gonta!! (Japan),other,"vertical, direction unknown",,vertical?,yes,metro,ships with databases,decoryah,,Japan,1,1993,Yanyaka,,moegonta,_Arcade/_Decoryah/_Metro/_alternatives/_Lady Killer/Moeyo Gonta!! (Japan).mra
-Mogu Chan,other,native,,ccw,no,Vastar,ships with databases,distribution,,World (no Japanese set),0,1982,Orca (Eastern Commerce Inc. license),Shooter,moguchan,_Arcade/Mogu Chan.mra
+Mogu Chan,other,native,,ccw,yes,Vastar,ships with databases,distribution,,World (no Japanese set),0,1982,Orca (Eastern Commerce Inc. license),Platform,moguchan,_Arcade/Mogu Chan.mra
 Money Money (set 1),other,flip setting,,cw,yes,Meathax_Zaccaria,ships with databases,ongo,,World (no Japanese set),0,1983,Zaccaria,,monymony,_Arcade/Money Money (set 1).mra
 Motos,other,flip setting,confirmed by DB tags,cw,yes,druaga,ships with databases,distribution,,no region in name,0,1985,Namco,Puzzle - Misc.,motos,_Arcade/Motos.mra
 Mr. Do Nightmare,other,flip setting,confirmed by DB tags,cw,yes,galaxian,ships with databases,distribution,,no region in name,0,2004,Crazy Ivan,Maze - Digging,mrdonight,_Arcade/Mr. Do Nightmare.mra
@@ -808,4 +809,5 @@ Zzyzzyxx,other,native,CONFLICT: DB tags say CW tate only,ccw,yes,freeze,ships wi
 "Destroyer (FF, Cidelsa, 1980)",unsorted,horizontal? (no rotation tag): scaler rotation only,,horizontal?,unknown,ffdestroyer,ships with databases,jlrh,,no region in name,0,1980,Cidelsa,Shooter,destryer,"_Arcade/Destroyer (FF, Cidelsa, 1980).mra"
 "Draco (FF, Cidelsa, 1981)",unsorted,horizontal? (no rotation tag): scaler rotation only,,horizontal?,unknown,ffdraco,ships with databases,jlrh,,no region in name,0,1981,Cidelsa,Shooter,draco,"_Arcade/Draco (FF, Cidelsa, 1981).mra"
 "Hole Land (FF, Tecfri, 1984)",unsorted,horizontal? (no rotation tag): scaler rotation only,,horizontal?,unknown,ffholeland,ships with databases,jlrh,,no region in name,1,1984,Tecfri,Shooter,holeland,"_Arcade/Hole Land (FF, Tecfri, 1984).mra"
+Markham,unsorted,horizontal: scaler rotation only,,horizontal,yes,Kangaroo,ships with databases,distribution,,World (no Japanese set),0,1983,Sun Electronics,Shooter,markham,_Arcade/Markham.mra
 Must Shoot TV (prototype),unsorted,horizontal: scaler rotation only,,horizontal,yes,ITech32,ships with databases,slopcore,,World (no Japanese set),0,199?,Incredible Technologies,Shooter,shoottv,_Arcade/_Slop Cores/Must Shoot TV (prototype).mra
