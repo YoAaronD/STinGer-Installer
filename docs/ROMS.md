@@ -9,9 +9,9 @@ Full list: [`roms.csv`](roms.csv). Regenerated with every database build.
 | Status | Games | Meaning |
 | --- | --- | --- |
 | covered | 389 | Everything it needs comes with STinGer's ROM list |
-| parent only | 120 | Only the parent set is there (typical for Japanese versions). Works: the zips are merged sets, so the clone's files are inside (tested with 1941 Japan) |
+| parent only | 119 | Only the parent set is there (typical for Japanese versions). Works: the zips are merged sets, so the clone's files are inside (tested with 1941 Japan) |
 | partial | 46 | Some files are there, but not the game's own zip |
-| missing | 2 | Neither source has it: supply the zips yourself |
+| missing | 6 | Neither source has it: supply the zips yourself |
 | no zip listed | 10 | The MRA names no zip (homebrew or built-in) |
 
 Covered games by where their ROMs come from: Arcade ROMs DB 244, Ongo 134, decoryah 9, both 2.
@@ -23,7 +23,7 @@ Covered games by where their ROMs come from: Arcade ROMs DB 244, Ongo 134, decor
 | blackwine | 2 | 0 | 0 | 0 | 0 |
 | coinop | 9 | 2 | 3 | 0 | 0 |
 | decoryah | 9 | 4 | 1 | 0 | 0 |
-| distribution | 207 | 52 | 19 | 2 | 10 |
+| distribution | 207 | 51 | 19 | 6 | 10 |
 | jlrh | 6 | 0 | 0 | 0 | 0 |
 | jotego | 27 | 23 | 15 | 0 | 0 |
 | kuze | 3 | 5 | 0 | 0 | 0 |
@@ -69,6 +69,8 @@ The number is how many STinGer games use that zip.
 - `gmahou.zip` (1)
 - `gunball.zip` (1)
 - `hishouza.zip` (1)
+- `hoccer.zip` (1)
+- `hopprobo.zip` (1)
 - `karatedo.zip` (1)
 - `karatevs.zip` (1)
 - `labyrunr.zip` (1)
@@ -82,4 +84,6 @@ The number is how many STinGer games use that zip.
 - `scrambles.zip` (1)
 - `sncwgltd.zip` (1)
 - `sngkace.zip` (1)
+- `springer.zip` (1)
 - `trigon.zip` (1)
+- `wanted.zip` (1)

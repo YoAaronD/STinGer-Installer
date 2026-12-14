@@ -261,7 +261,7 @@ Sonic Boom (FD1094 317-0053),core,native,confirmed by DB tags,ccw,yes,jts16b,shi
 Sonic Wings Limited (Japan),core,"vertical, direction unknown",,vertical?,unknown,XNZN1,ships with databases,ongo,,Japan,0,1996,Video System Co.,Shooter,sncwgltd,_Arcade/Sonic Wings Limited (Japan).mra
 Soukyugurentai - Terra Diver (JUET 960821 V1.000),core,horizontal: scaler rotation only,,horizontal,unknown,ST-V,ships with databases,distribution,,no region in name,0,1996,Raizing / Eighting,Shooter - Flying Vertical,sokyugrt,_Arcade/Soukyugurentai - Terra Diver (JUET 960821 V1.000).mra
 Space Battle Ship Gomorrah (Japan),core,horizontal: scaler rotation only,,horizontal,yes,NMK16_GunnailMD,ships with databases,distribution,kuze,Japan,3,1990,UPL,Shooter,sbsgomo,_Arcade/_alternatives/_Bio-ship Paladin/Space Battle Ship Gomorrah (Japan) [MD].mra
-Space Dungeon,core,native,confirmed by DB tags,ccw,no,Qix,ships with databases,distribution,,World (no Japanese set),0,1981,Taito America Corporation,Shooter,sdungeon,_Arcade/Space Dungeon.mra
+Space Dungeon,core,native,confirmed by DB tags,ccw,yes,Qix,ships with databases,distribution,,World (no Japanese set),1,1981,Taito America Corporation,Shooter,sdungeon,_Arcade/Space Dungeon.mra
 Space Launcher,core,native,,ccw,unknown,Meathax_Nintendo8080,ships with databases,ongo,,no region in name,0,1979,Nintendo,Shooter,spacelnc,_Arcade/Space Launcher.mra
 SRD: Super Real Darwin (Japan),core,native,,ccw,yes,dec8,ships with databases,shmupfan,,Japan,2,1987,Data East Corporation,,srdarwinj,_Arcade/_alternatives/_SRD Super Real Darwin/SRD - Super Real Darwin (Japan).mra
 Stagger I (Japan),core,native,,ccw,yes,NMK16_AfegaMD,ships with databases,distribution,kuze,Japan,19,1998,Afega,Shooter,stagger1,_Arcade/Stagger I (Japan) [MD].mra
@@ -386,7 +386,7 @@ Sea Wolf,fixed,horizontal: scaler rotation only,,horizontal,unknown,spaceinvader
 Sea Wolf II,fixed,horizontal: scaler rotation only,,horizontal,unknown,astrocade,ships with databases,distribution,,no region in name,0,1978,Dave Nutting Associates,Shooter - Gallery,seawolf2,_Arcade/Sea Wolf II.mra
 SF-HiSplitter (set 1),fixed,native,,ccw,unknown,Meathax_Nintendo8080,ships with databases,ongo,,no region in name,0,1979,Nintendo,Shooter,highsplt,_Arcade/SF-HiSplitter (set 1).mra
 Sheriff,fixed,native,,ccw,unknown,Meathax_Nintendo8080,ships with databases,ongo,,no region in name,0,1979,Nintendo,Shooter,sheriff,_Arcade/Sheriff.mra
-Slither,fixed,native,confirmed by DB tags,ccw,unknown,Qix,ships with databases,distribution,,World (no Japanese set),0,1982,Century II (GDI license),Shooter - Gallery,slither,_Arcade/Slither.mra
+Slither,fixed,native,confirmed by DB tags,ccw,yes,Qix,ships with databases,distribution,,World (no Japanese set),1,1982,Century II (GDI license),Shooter - Gallery,slither,_Arcade/Slither.mra
 Space Bomber (ver. B),fixed,native,confirmed by DB tags,ccw,unknown,PsikyoSH2,ships with databases,distribution,,no region in name,1,1998,Psikyo,Shooter - Gallery,sbomber,_Arcade/Space Bomber (ver. B).mra
 Space Cruiser,fixed,flip setting,confirmed by DB tags,cw,yes,TaitoSJ,ships with databases,distribution,,no region in name,0,1981,Taito Corporation,Shooter - Gallery,spacecr,_Arcade/Space Cruiser.mra
 Space Encounters,fixed,horizontal: scaler rotation only,,horizontal,unknown,spaceinvaders,ships with databases,distribution,,no region in name,0,1980,Midway,Shooter - Gallery,spcenctr,_Arcade/Space Encounters.mra
@@ -578,7 +578,7 @@ Cavelon,other,flip setting,confirmed by DB tags,cw,yes,scramble,ships with datab
 "Chequered Flag (FF, Konami, 1988)",other,UPSIDE DOWN (no flip known),,cw,unknown,ffcheqflag,ships with databases,jlrh,,World (no Japanese set),0,1988,Konami,,chqflag,"_Arcade/Chequered Flag (FF, Konami, 1988).mra"
 "Circus Charlie (level select, set 1)",other,flip setting,confirmed by DB tags,cw,yes,jtcircus,ships with databases,jotego,,World (no Japanese set),5,1984,Konami,"Platform - Run, Jump & Scrolling",circusc,"_Arcade/Circus Charlie (level select, set 1).mra"
 Colony 7,other,native,confirmed by DB tags,ccw,no,defender,ships with databases,distribution,,no region in name,1,1981,Taito,Shooter - Command,colony7,_Arcade/Colony 7 (Set 1).mra
-Complex X,other,native,confirmed by DB tags,ccw,no,Qix,ships with databases,distribution,,World (no Japanese set),0,1983,Taito America Corporation,Maze,complexx,_Arcade/Complex X.mra
+Complex X,other,native,confirmed by DB tags,ccw,yes,Qix,ships with databases,distribution,,World (no Japanese set),0,1984,Taito America Corporation,Maze,complexx,_Arcade/Complex X.mra
 CongoBongo,other,flip setting,confirmed by DB tags,cw,yes,CongoBongo,ships with databases,distribution,,no region in name,1,1983,Sega/Gremlin,Platform - Run Jump,congo,_Arcade/Congo Bongo.mra
 "Contra (Japan, set 1)",other,flip setting,confirmed by DB tags,cw,yes,jtcontra,ships with databases,jotego,,Japan,6,1987,Konami,Platform - Shooter Scrolling,contraj,"_Arcade/_alternatives/_Contra/Contra (Japan, set 1).mra"
 Cosmo Police Galivan (12/26/1985),other,native,confirmed by DB tags,ccw,yes,galivan,ships with databases,distribution,,no region in name,0,1985,Nichibutsu,Platform - Fighter Scrolling,galivan,_Arcade/Cosmo Police Galivan (12-26-1985).mra
@@ -636,6 +636,8 @@ Heart Attack,other,"vertical, direction unknown",,vertical?,unknown,bazset_CVS,s
 Hero,other,"vertical, direction unknown",,vertical?,unknown,bazset_CVS,ships with databases,ongo,,no region in name,0,1984,"Seatongrove UK, Ltd.",Arcade,hero,_Arcade/Hero.mra
 High Way Race,other,native,confirmed by DB tags,ccw,yes,TaitoSJ,ships with databases,distribution,,no region in name,0,1983,Taito Corporation,Driving - Race,hwrace,_Arcade/High Way Race.mra
 "Hissatsu Buraiken (Japan, rev. A)",other,flip setting,confirmed by DB tags,cw,yes,jttrojan,ships with databases,jotego,,Japan,5,1987,Capcom,Fighter - Vertical,buraiken,"_Arcade/_alternatives/_Avengers/Hissatsu Buraiken (Japan, rev. A).mra"
+Hoccer,other,flip setting,,cw,yes,Vastar,ships with databases,distribution,,World (no Japanese set),1,1983,"Eastern Micro Electronics, Inc.",Sports,hoccer,_Arcade/Hoccer.mra
+Hopper Robo,other,flip setting,,cw,yes,Vastar,ships with databases,distribution,,World (no Japanese set),0,1983,Sega,Maze,hopprobo,_Arcade/Hopper Robo.mra
 Hot Shots Tennis (v1.1),other,UPSIDE DOWN (no flip known),,cw,unknown,Gm0rk_ITech8,ships with databases,ongo,,no region in name,1,1990,Strata / Incredible Technologies,Sports / Tennis,hstennis,_Arcade/Hot Shots Tennis (v1.1).mra
 Hunchback (set 1),other,"vertical, direction unknown",,vertical?,unknown,bazset_CVS,ships with databases,ongo,,no region in name,0,1983,Century Electronics,Arcade,hunchbak,_Arcade/Hunchback (set 1).mra
 Hunchback Olympic,other,"vertical, direction unknown",,vertical?,unknown,bazset_CVS,ships with databases,ongo,,no region in name,0,1984,"Seatongrove UK, Ltd.",Arcade,huncholy,_Arcade/Hunchback Olympic.mra
@@ -727,8 +729,7 @@ Psychic 5,other,native,,ccw,unknown,Psychic5,ships with databases,distribution,,
 Pulsar,other,native,confirmed by DB tags,ccw,no,SegaVICZ80,ships with databases,distribution,,no region in name,0,1981,Sega Enterprises/Gremlin Industries,Maze - Shooter Small,pulsar,_Arcade/Pulsar.mra
 Q*bert,other,native,,ccw,yes,qbert,ships with databases,distribution,,Japan,4,1982,Gottlieb (Konami license),Platform - Run Jump,qbertj,_Arcade/_alternatives/_Q'bert/Q'bert (Japan).mra
 Q*bert Qubes,other,native,confirmed by DB tags,ccw,unknown,qbert,ships with databases,distribution,,no region in name,0,1982,Gottlieb,Platform - Run Jump,qbertqub,_Arcade/QBert Qubes.mra
-Qix,other,native,confirmed by DB tags,ccw,no,Qix,ships with databases,distribution,,World (no Japanese set),3,1981,Taito America Corporation,Maze,qix,_Arcade/Qix.mra
-Qix II (Tournament),other,native,confirmed by DB tags,ccw,no,Qix,ships with databases,distribution,,World (no Japanese set),0,1981,Taito America Corporation,Maze,qix2,_Arcade/Qix II (Tournament).mra
+Qix,other,native,confirmed by DB tags,ccw,yes,Qix,ships with databases,distribution,,World (no Japanese set),4,1981,Taito America Corporation,Maze,qix,_Arcade/Qix.mra
 Quester (Japan),other,flip setting,confirmed by DB tags,cw,yes,jtshouse,ships with databases,jotego,,Japan,1,1987,Namco,Ball & Paddle - Breakout,quester,_Arcade/Quester (Japan).mra
 Radar Zone,other,"vertical, direction unknown",,vertical?,unknown,bazset_CVS,ships with databases,ongo,,no region in name,0,1982,Century Electronics,Arcade,radarzon,_Arcade/Radar Zone.mra
 Raiders,other,"vertical, direction unknown",,vertical?,unknown,bazset_CVS,ships with databases,ongo,,no region in name,0,1983,Century Electronics,Arcade,raiders,_Arcade/Raiders.mra
@@ -754,6 +755,7 @@ Space Fortress (CVS),other,"vertical, direction unknown",,vertical?,unknown,bazs
 Space Panic,other,native,confirmed by DB tags,ccw,yes,cosmic,ships with databases,distribution,,no region in name,0,1981,Universal,Platform - Run Jump,panic,_Arcade/Space Panic.mra
 "Speed Ball (FF, Tecfri, 1987)",other,native,,ccw,unknown,ffspeedbal,ships with databases,jlrh,,no region in name,2,1987,Tecfri / Desystem S.A.,Pinball,speedbal,"_Arcade/Speed Ball (FF, Tecfri, 1987).mra"
 Speed Coin,other,flip setting,confirmed by DB tags,cw,yes,scramble,ships with databases,distribution,,no region in name,0,1984,Stern,Puzzle - Misc.,spdcoin,_Arcade/Speed Coin.mra
+Springer,other,native,,ccw,yes,Vastar,ships with databases,distribution,,World (no Japanese set),0,1982,Orca,Platform,springer,_Arcade/Springer.mra
 Strata Bowling (v3),other,native,,ccw,unknown,Gm0rk_ITech8,ships with databases,ongo,,no region in name,1,1990,Strata / Incredible Technologies,Sports / Bowling,stratab,_Arcade/Strata Bowling (v3).mra
 Super Bagman,other,UPSIDE DOWN (no flip known),confirmed by DB tags,cw,no,bagman,ships with databases,distribution,,no region in name,2,1984,Valadon Automation,Platform - Run Jump,sbagman,_Arcade/Super Bagman.mra
 "Super Basketball (version I, encrypted)",other,UPSIDE DOWN (no flip known),confirmed by DB tags,cw,unknown,jtsbaskt,ships with databases,jotego,,World (no Japanese set),3,1984,Konami,Sports - Basketball,sbasketb,"_Arcade/Super Basketball (version I, encrypted).mra"
@@ -770,7 +772,7 @@ Talbot,other,native,confirmed by DB tags,ccw,yes,ChampionBaseball,ships with dat
 Tank Battalion,other,UPSIDE DOWN (no flip known),confirmed by DB tags,cw,unknown,TankBattalion,ships with databases,distribution,,no region in name,0,1980,Namco,Maze - Shooter Small,tankbatt,_Arcade/Tank Battalion.mra
 Tee'd Off (World),other,UPSIDE DOWN (no flip known),confirmed by DB tags,cw,unknown,bazset_TeedOff,ships with databases,ongo,,World (no Japanese set),0,1987,Tecmo,Sports - Golf,teedoff,_Arcade/Tee'd Off (World).mra
 Tetris,other,native,,ccw,no,ataritetris,ships with databases,distribution,,no region in name,3,1989,Atari,Puzzle - Drop,atetrisc2,_Arcade/_alternatives/_Tetris (Atari)/Tetris (cocktail set 2).mra
-The Electric Yo-Yo,other,native,confirmed by DB tags,ccw,unknown,Qix,ships with databases,distribution,,World (no Japanese set),0,1982,Taito America Corporation,Maze - Collect,elecyoyo,_Arcade/The Electric Yo-Yo.mra
+The Electric Yo-Yo,other,native,confirmed by DB tags,ccw,yes,Qix,ships with databases,distribution,,World (no Japanese set),1,1982,Taito America Corporation,Maze - Collect,elecyoyo,_Arcade/The Electric Yo-Yo.mra
 The Lost Castle In Darkmist,other,native,,ccw,unknown,darkmist_mister,ships with databases,coinop,ongo,World (no Japanese set),1,1986,Seibu Kaihatsu / Taito Corporation,Platform,darkmist,_Arcade/The Lost Castle In Darkmist [CoC].mra
 The Tower,other,native,confirmed by DB tags,ccw,unknown,DECOCassette,ships with databases,distribution,,no region in name,0,1981,Data East,Climbing - Building,ctower,_Arcade/The Tower (DECO).mra
 The Tower of Druaga,other,flip setting,settled by DB tags (core has a flip),cw,no,druaga,ships with databases,distribution,,no region in name,2,1984,Namco,Maze - Collect,todruaga,_Arcade/The Tower of Druaga.mra
@@ -794,6 +796,7 @@ Vandyke (Japan),other,native,,ccw,yes,NMK16_GunnailMD,ships with databases,distr
 Video Eight Ball,other,"vertical, direction unknown",,vertical?,unknown,bazset_CVS,ships with databases,ongo,,no region in name,0,1982,Century Electronics,Arcade,8ball,_Arcade/Video Eight Ball.mra
 "Volfied (Japan, rev 1)",other,native,,ccw,yes,jtvlfied,ships with databases,jotego,,Japan,5,1989,Taito Corporation,,volfiedj,"_Arcade/_alternatives/_Volfied/Volfied (Japan, rev 1).mra"
 Wall Street,other,"vertical, direction unknown",,vertical?,unknown,bazset_CVS,ships with databases,ongo,,no region in name,0,1982,Century Electronics,Arcade,wallst,_Arcade/Wall Street.mra
+Wanted,other,flip setting,,cw,yes,Vastar,ships with databases,distribution,,World (no Japanese set),0,1984,Sigma Enterprises Inc.,Maze,wanted,_Arcade/Wanted (Sigma).mra
 Water Match,other,native,confirmed by DB tags,ccw,no,segasys1,ships with databases,distribution,,no region in name,0,1984,Sega,Sports - Track & Field,wmatch,_Arcade/Water Match (315-5064).mra
 Water Ski,other,native,confirmed by DB tags,ccw,yes,TaitoSJ,ships with databases,distribution,,no region in name,0,1983,Taito Corporation,Sports - Skiing,waterski,_Arcade/Water Ski.mra
 Wiz,other,"vertical, direction unknown",,vertical?,unknown,bazset_Wiz,ships with databases,ongo,,no region in name,0,1985,Seibu Kaihatsu,Arcade,wiz,_Arcade/Wiz.mra
@@ -805,9 +808,14 @@ Zzyzzyxx,other,native,CONFLICT: DB tags say CW tate only,ccw,yes,freeze,ships wi
 "Altair (FF, Cidelsa, 1981)",unsorted,horizontal? (no rotation tag): scaler rotation only,,horizontal?,unknown,ffaltair,ships with databases,jlrh,,no region in name,0,1981,Cidelsa,Shooter,altair,"_Arcade/Altair (FF, Cidelsa, 1981).mra"
 "Altair II (FF, Cidelsa, 198?)",unsorted,horizontal? (no rotation tag): scaler rotation only,,horizontal?,unknown,ffaltair,ships with databases,jlrh,,no region in name,0,198?,Cidelsa,Shooter,altair2,"_Arcade/Altair II (FF, Cidelsa, 198x).mra"
 "Ambush (FF, Tecfri, 1983, Japan)",unsorted,horizontal? (no rotation tag): scaler rotation only,,horizontal?,unknown,ffambush,ships with databases,jlrh,,Japan,3,1983,Tecfri (Nippon Amuse license),Shooter,ambushj,"_Arcade/_alternatives/_Ambush/Ambush (FF, Tecfri, 1983, Japan).mra"
+Battle Cruiser M-12,unsorted,flip setting,,cw,yes,Vastar,ships with databases,distribution,,World (no Japanese set),0,1983,Sigma Enterprises Inc.,Shooter,bcruzm12,_Arcade/Battle Cruiser M-12.mra
 "Cyber Troopers Virtual-On - Twin (Japan, Revision B)",unsorted,horizontal? (no rotation tag): scaler rotation only,,horizontal?,unknown,Model2B,ships with databases,ongo,,Japan,5,1995,Sega,Shooter,vonj,"_Arcade/_alternatives/_Cyber Troopers Virtual-On - Twin/Cyber Troopers Virtual-On - Twin (Japan, Revision B).mra"
 "Destroyer (FF, Cidelsa, 1980)",unsorted,horizontal? (no rotation tag): scaler rotation only,,horizontal?,unknown,ffdestroyer,ships with databases,jlrh,,no region in name,0,1980,Cidelsa,Shooter,destryer,"_Arcade/Destroyer (FF, Cidelsa, 1980).mra"
 "Draco (FF, Cidelsa, 1981)",unsorted,horizontal? (no rotation tag): scaler rotation only,,horizontal?,unknown,ffdraco,ships with databases,jlrh,,no region in name,0,1981,Cidelsa,Shooter,draco,"_Arcade/Draco (FF, Cidelsa, 1981).mra"
+Espial (Japan),unsorted,horizontal: scaler rotation only,,horizontal,yes,Vastar,ships with databases,distribution,,Japan,3,1983,Orca / Thunderbolt,Shooter,espialj,_Arcade/_alternatives/_Espial/Espial (Japan).mra
+Funky Bee,unsorted,flip setting,,cw,yes,Vastar,ships with databases,distribution,,World (no Japanese set),1,1982,Orca,Shooter,funkybee,_Arcade/Funky Bee.mra
 "Hole Land (FF, Tecfri, 1984)",unsorted,horizontal? (no rotation tag): scaler rotation only,,horizontal?,unknown,ffholeland,ships with databases,jlrh,,no region in name,1,1984,Tecfri,Shooter,holeland,"_Arcade/Hole Land (FF, Tecfri, 1984).mra"
 Markham,unsorted,horizontal: scaler rotation only,,horizontal,yes,Kangaroo,ships with databases,distribution,,World (no Japanese set),0,1983,Sun Electronics,Shooter,markham,_Arcade/Markham.mra
 Must Shoot TV (prototype),unsorted,horizontal: scaler rotation only,,horizontal,yes,ITech32,ships with databases,slopcore,,World (no Japanese set),0,199?,Incredible Technologies,Shooter,shoottv,_Arcade/_Slop Cores/Must Shoot TV (prototype).mra
+Net Wars,unsorted,flip setting,,cw,yes,Vastar,ships with databases,distribution,,World (no Japanese set),0,1983,Orca (Esco Trading Co license),Shooter,netwars,_Arcade/Net Wars.mra
+Sky Lancer,unsorted,flip setting,,cw,yes,Vastar,ships with databases,distribution,,World (no Japanese set),1,1983,Orca,Shooter,skylancr,_Arcade/Sky Lancer.mra
