@@ -407,8 +407,8 @@ _Other Vertical Games,Heart Attack,heartatk,bazset_CVS,ongo,covered,Ongo,heartat
 _Other Vertical Games,Hero,hero,bazset_CVS,ongo,covered,Ongo,hero.zip,
 _Other Vertical Games,High Way Race,hwrace,TaitoSJ,distribution,covered,Arcade ROMs DB,hwrace.zip,
 _Other Vertical Games,"Hissatsu Buraiken (Japan, rev. A)",buraiken,jttrojan,jotego,partial,Arcade ROMs DB,buraiken.zip | avengers.zip,buraiken.zip
-_Other Vertical Games,Hoccer,hoccer,Vastar,distribution,missing,,hoccer.zip,hoccer.zip
-_Other Vertical Games,Hopper Robo,hopprobo,Vastar,distribution,missing,,hopprobo.zip,hopprobo.zip
+_Other Vertical Games,Hoccer,hoccer,Vastar,distribution,covered,Arcade ROMs DB,hoccer.zip,
+_Other Vertical Games,Hopper Robo,hopprobo,Vastar,distribution,covered,Arcade ROMs DB,hopprobo.zip,
 _Other Vertical Games,Hot Shots Tennis (v1.1),hstennis,Gm0rk_ITech8,ongo,covered,Ongo,hstennis.zip,
 _Other Vertical Games,Hunchback (set 1),hunchbak,bazset_CVS,ongo,covered,Ongo,hunchbak.zip,
 _Other Vertical Games,Hunchback Olympic,huncholy,bazset_CVS,ongo,covered,Ongo,huncholy.zip,
@@ -521,7 +521,7 @@ _Other Vertical Games,Space Fortress (CVS),spacefrt,bazset_CVS,ongo,covered,Ongo
 _Other Vertical Games,Space Panic,panic,cosmic,distribution,covered,Arcade ROMs DB,panic.zip,
 _Other Vertical Games,"Speed Ball (FF, Tecfri, 1987)",speedbal,ffspeedbal,jlrh,covered,Ongo,speedbal.zip,
 _Other Vertical Games,Speed Coin,spdcoin,scramble,distribution,covered,Arcade ROMs DB,spdcoin.zip,
-_Other Vertical Games,Springer,springer,Vastar,distribution,missing,,springer.zip,springer.zip
+_Other Vertical Games,Springer,springer,Vastar,distribution,covered,Arcade ROMs DB,springer.zip,
 _Other Vertical Games,Strata Bowling (v3),stratab,Gm0rk_ITech8,ongo,covered,Ongo,stratab.zip,
 _Other Vertical Games,Super Bagman,sbagman,bagman,distribution,partial,Arcade ROMs DB,sbagman.zip | sbagman2.zip,sbagman2.zip
 _Other Vertical Games,"Super Basketball (version I, encrypted)",sbasketb,jtsbaskt,jotego,covered,Arcade ROMs DB,sbasketb.zip,
@@ -560,7 +560,7 @@ _Other Vertical Games,Van-Van Car,vanvan,pacman,distribution,covered,Arcade ROMs
 _Other Vertical Games,Video Eight Ball,8ball,bazset_CVS,ongo,covered,Ongo,8ball.zip,
 _Other Vertical Games,"Volfied (Japan, rev 1)",volfiedj,jtvlfied,jotego,parent only,Arcade ROMs DB,volfiedj.zip | volfied.zip | cchip.zip,volfiedj.zip
 _Other Vertical Games,Wall Street,wallst,bazset_CVS,ongo,covered,Ongo,wallst.zip,
-_Other Vertical Games,Wanted (Sigma),wanted,Vastar,distribution,missing,,wanted.zip,wanted.zip
+_Other Vertical Games,Wanted (Sigma),wanted,Vastar,distribution,covered,Arcade ROMs DB,wanted.zip,
 _Other Vertical Games,Water Match (315-5064),wmatch,segasys1,distribution,covered,Arcade ROMs DB,wmatch.zip,
 _Other Vertical Games,Water Ski,waterski,TaitoSJ,distribution,covered,Arcade ROMs DB,waterski.zip,
 _Other Vertical Games,Wiz,wiz,bazset_Wiz,ongo,covered,Ongo,wiz.zip,
