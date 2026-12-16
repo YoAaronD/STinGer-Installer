@@ -8,13 +8,13 @@ Full list: [`roms.csv`](roms.csv). Regenerated with every database build.
 
 | Status | Games | Meaning |
 | --- | --- | --- |
-| covered | 393 | Everything it needs comes with STinGer's ROM list |
+| covered | 392 | Everything it needs comes with STinGer's ROM list |
 | parent only | 119 | Only the parent set is there (typical for Japanese versions). Works: the zips are merged sets, so the clone's files are inside (tested with 1941 Japan) |
-| partial | 46 | Some files are there, but not the game's own zip |
+| partial | 47 | Some files are there, but not the game's own zip |
 | missing | 2 | Neither source has it: supply the zips yourself |
 | no zip listed | 10 | The MRA names no zip (homebrew or built-in) |
 
-Covered games by where their ROMs come from: Arcade ROMs DB 248, Ongo 134, decoryah 9, both 2.
+Covered games by where their ROMs come from: Arcade ROMs DB 248, Ongo 134, decoryah 9, both 1.
 
 ## By source
 
@@ -27,7 +27,7 @@ Covered games by where their ROMs come from: Arcade ROMs DB 248, Ongo 134, decor
 | jlrh | 6 | 0 | 0 | 0 | 0 |
 | jotego | 27 | 23 | 15 | 0 | 0 |
 | kuze | 3 | 5 | 0 | 0 | 0 |
-| ongo | 113 | 26 | 7 | 0 | 0 |
+| ongo | 112 | 26 | 8 | 0 | 0 |
 | shmupfan | 10 | 6 | 1 | 0 | 0 |
 | slopcore | 3 | 2 | 0 | 0 | 0 |
 
@@ -36,6 +36,7 @@ Covered games by where their ROMs come from: Arcade ROMs DB 248, Ongo 134, decor
 For games marked partial or missing. Put them in `games/mame/` on the SD card.
 The number is how many STinGer games use that zip.
 
+- `ddpdojblk.zip` (2)
 - `jtbeta.zip` (2)
 - `ktiger.zip` (2)
 - `rayforce.zip` (2)
@@ -55,7 +56,6 @@ The number is how many STinGer games use that zip.
 - `daisenpu.zip` (1)
 - `ddonpachj.zip` (1)
 - `ddpdojb.zip` (1)
-- `ddpdojblk.zip` (1)
 - `detatwin.zip` (1)
 - `devilfsg.zip` (1)
 - `dfeveron.zip` (1)
