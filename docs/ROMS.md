@@ -8,20 +8,20 @@ Full list: [`roms.csv`](roms.csv). Regenerated with every database build.
 
 | Status | Games | Meaning |
 | --- | --- | --- |
-| covered | 392 | Everything it needs comes with STinGer's ROM list |
-| parent only | 119 | Only the parent set is there (typical for Japanese versions). Works: the zips are merged sets, so the clone's files are inside (tested with 1941 Japan) |
+| covered | 391 | Everything it needs comes with STinGer's ROM list |
+| parent only | 120 | Only the parent set is there (typical for Japanese versions). Works: the zips are merged sets, so the clone's files are inside (tested with 1941 Japan) |
 | partial | 47 | Some files are there, but not the game's own zip |
 | missing | 2 | Neither source has it: supply the zips yourself |
 | no zip listed | 10 | The MRA names no zip (homebrew or built-in) |
 
-Covered games by where their ROMs come from: Arcade ROMs DB 248, Ongo 134, decoryah 9, both 1.
+Covered games by where their ROMs come from: Arcade ROMs DB 247, Ongo 134, decoryah 9, both 1.
 
 ## By source
 
 | Source | covered | parent only | partial | missing | no zip listed |
 | --- | --- | --- | --- | --- | --- |
 | blackwine | 2 | 0 | 0 | 0 | 0 |
-| coinop | 9 | 2 | 3 | 0 | 0 |
+| coinop | 8 | 3 | 3 | 0 | 0 |
 | decoryah | 9 | 4 | 1 | 0 | 0 |
 | distribution | 211 | 51 | 19 | 2 | 10 |
 | jlrh | 6 | 0 | 0 | 0 | 0 |
@@ -46,9 +46,9 @@ The number is how many STinGer games use that zip.
 - `/sound/pulsar.zip` (1)
 - `arkanoidj.zip` (1)
 - `arkatayt.zip` (1)
-- `bnjm.zip` (1)
 - `bronx.zip` (1)
 - `buraiken.zip` (1)
+- `caractn.zip` (1)
 - `cfishing.zip` (1)
 - `chamburger.zip` (1)
 - `crazycop.zip` (1)
