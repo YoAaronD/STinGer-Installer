@@ -8,20 +8,20 @@ Full list: [`roms.csv`](roms.csv). Regenerated with every database build.
 
 | Status | Games | Meaning |
 | --- | --- | --- |
-| covered | 382 | Everything it needs comes with STinGer's ROM list |
-| parent only | 120 | Only the parent set is there (typical for Japanese versions). Works: the zips are merged sets, so the clone's files are inside (tested with 1941 Japan) |
-| partial | 58 | Some files are there, but not the game's own zip |
+| covered | 379 | Everything it needs comes with STinGer's ROM list |
+| parent only | 117 | Only the parent set is there (typical for Japanese versions). Works: the zips are merged sets, so the clone's files are inside (tested with 1941 Japan) |
+| partial | 57 | Some files are there, but not the game's own zip |
 | missing | 2 | Neither source has it: supply the zips yourself |
 | no zip listed | 10 | The MRA names no zip (homebrew or built-in) |
 
-Covered games by where their ROMs come from: Arcade ROMs DB 239, Ongo 133, decoryah 9, both 1.
+Covered games by where their ROMs come from: Arcade ROMs DB 239, Ongo 130, decoryah 9, both 1.
 
 ## By source
 
 | Source | covered | parent only | partial | missing | no zip listed |
 | --- | --- | --- | --- | --- | --- |
 | blackwine | 1 | 0 | 0 | 0 | 0 |
-| coinop | 8 | 3 | 3 | 0 | 0 |
+| coinop | 8 | 2 | 2 | 0 | 0 |
 | decoryah | 9 | 4 | 1 | 0 | 0 |
 | distribution | 203 | 51 | 19 | 2 | 10 |
 | jlrh | 6 | 0 | 0 | 0 | 0 |
@@ -29,7 +29,6 @@ Covered games by where their ROMs come from: Arcade ROMs DB 239, Ongo 133, decor
 | kuze | 3 | 5 | 0 | 0 | 0 |
 | ongo | 112 | 26 | 8 | 0 | 0 |
 | shmupfan | 10 | 6 | 1 | 0 | 0 |
-| slopcore | 3 | 2 | 0 | 0 | 0 |
 
 ## Zips to supply yourself
 
@@ -79,7 +78,6 @@ The number is how many STinGer games use that zip.
 - `popflamn.zip` (1)
 - `ringking.zip` (1)
 - `rushcrsh.zip` (1)
-- `samesame2.zip` (1)
 - `sbagman2.zip` (1)
 - `scrambles.zip` (1)
 - `sncwgltd.zip` (1)
