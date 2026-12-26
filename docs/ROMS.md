@@ -10,8 +10,8 @@ Full list: [`roms.csv`](roms.csv). Regenerated with every database build.
 | --- | --- | --- |
 | covered | 379 | Everything it needs comes with STinGer's ROM list |
 | parent only | 117 | Only the parent set is there (typical for Japanese versions). Works: the zips are merged sets, so the clone's files are inside (tested with 1941 Japan) |
-| partial | 56 | Some files are there, but not the game's own zip |
-| missing | 3 | Neither source has it: supply the zips yourself |
+| partial | 57 | Some files are there, but not the game's own zip |
+| missing | 2 | Neither source has it: supply the zips yourself |
 | no zip listed | 10 | The MRA names no zip (homebrew or built-in) |
 
 Covered games by where their ROMs come from: Arcade ROMs DB 239, Ongo 130, decoryah 9, both 1.
@@ -23,7 +23,7 @@ Covered games by where their ROMs come from: Arcade ROMs DB 239, Ongo 130, decor
 | blackwine | 1 | 0 | 0 | 0 | 0 |
 | coinop | 8 | 2 | 2 | 0 | 0 |
 | decoryah | 9 | 4 | 1 | 0 | 0 |
-| distribution | 203 | 51 | 18 | 3 | 10 |
+| distribution | 203 | 51 | 19 | 2 | 10 |
 | jlrh | 6 | 0 | 0 | 0 | 0 |
 | jotego | 27 | 23 | 26 | 0 | 0 |
 | kuze | 3 | 5 | 0 | 0 | 0 |
@@ -37,8 +37,8 @@ The number is how many STinGer games use that zip.
 
 - `jtbeta.zip` (13)
 - `ddpdojblk.zip` (2)
+- `ktiger.zip` (2)
 - `rayforce.zip` (2)
-- `/hbmame/brubber.zip` (1)
 - `/hbmame/dkong.zip` (1)
 - `/sound/carnival.zip` (1)
 - `/sound/journey.zip` (1)
@@ -47,6 +47,7 @@ The number is how many STinGer games use that zip.
 - `arkatayt.zip` (1)
 - `bronx.zip` (1)
 - `buraiken.zip` (1)
+- `caractn.zip` (1)
 - `cfishing.zip` (1)
 - `chamburger.zip` (1)
 - `crazycop.zip` (1)
@@ -70,8 +71,6 @@ The number is how many STinGer games use that zip.
 - `hishouza.zip` (1)
 - `karatedo.zip` (1)
 - `karatevs.zip` (1)
-- `ktiger.zip` (1)
-- `ktigera.zip` (1)
 - `labyrunr.zip` (1)
 - `makyosen.zip` (1)
 - `moegonta.zip` (1)
