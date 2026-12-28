@@ -8,13 +8,13 @@ Full list: [`roms.csv`](roms.csv). Regenerated with every database build.
 
 | Status | Games | Meaning |
 | --- | --- | --- |
-| covered | 379 | Everything it needs comes with STinGer's ROM list |
+| covered | 378 | Everything it needs comes with STinGer's ROM list |
 | parent only | 117 | Only the parent set is there (typical for Japanese versions). Works: the zips are merged sets, so the clone's files are inside (tested with 1941 Japan) |
-| partial | 57 | Some files are there, but not the game's own zip |
+| partial | 58 | Some files are there, but not the game's own zip |
 | missing | 2 | Neither source has it: supply the zips yourself |
 | no zip listed | 10 | The MRA names no zip (homebrew or built-in) |
 
-Covered games by where their ROMs come from: Arcade ROMs DB 239, Ongo 130, decoryah 9, both 1.
+Covered games by where their ROMs come from: Arcade ROMs DB 239, Ongo 129, decoryah 9, both 1.
 
 ## By source
 
@@ -25,9 +25,9 @@ Covered games by where their ROMs come from: Arcade ROMs DB 239, Ongo 130, decor
 | decoryah | 9 | 4 | 1 | 0 | 0 |
 | distribution | 203 | 51 | 19 | 2 | 10 |
 | jlrh | 6 | 0 | 0 | 0 | 0 |
-| jotego | 27 | 23 | 26 | 0 | 0 |
+| jotego | 27 | 23 | 27 | 0 | 0 |
 | kuze | 3 | 5 | 0 | 0 | 0 |
-| ongo | 112 | 26 | 8 | 0 | 0 |
+| ongo | 111 | 26 | 8 | 0 | 0 |
 | shmupfan | 10 | 6 | 1 | 0 | 0 |
 
 ## Zips to supply yourself

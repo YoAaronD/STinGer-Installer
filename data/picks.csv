@@ -23,7 +23,7 @@ Arbalester,core,native,,ccw,yes,jtarblst,ships with databases,jotego,,World (no 
 Arcadia (NMK),core,native,,ccw,yes,NMK16_RapheroMD,ships with databases,distribution,kuze,no region in name,5,1994,NMK,Shooter,arcadian,_Arcade/Arcadia (NMK) [MD].mra
 Area 88 (Japan Resale Ver.),core,horizontal: scaler rotation only,,horizontal,yes,jtcps1,ships with databases,jotego,coinop,Japan,5,1989,Capcom,Shooter - Flying Horizontal,area88r,_Arcade/_alternatives/_U.N. Squadron/Area 88 (Japan Resale Ver.).mra
 "Ares no Tsubasa (Japan, rev. A)",core,flip setting,confirmed by DB tags,cw,yes,jtsectnz,ships with databases,jotego,,Japan,4,1986,Capcom,Shooter - Flying Vertical,lwingsja,"_Arcade/_alternatives/_Legendary Wings/Ares no Tsubasa (Japan, rev. A).mra"
-Argus,core,native,,ccw,yes,Meathax_Argus,ships with databases,ongo,,no region in name,0,1986,NMK (Jaleco license),,argus,_Arcade/Argus.mra
+Argus,core,native,,ccw,yes,jtargus,ships with databases,jotego,ongo,World (no Japanese set),1,1986,NMK (Jaleco license),,argus,_Arcade/Argus.mra
 Argus no senshi (Japan),core,horizontal: scaler rotation only,,horizontal,unknown,tecmo,ships with databases,distribution,,Japan,0,1986,Tecmo,Platform - Fighter Scrolling,rygarj,_Arcade/_alternatives/_Rygar/Argus no senshi (Japan).mra
 Arian Mission,core,native,,ccw,yes,SNK_TripleZ80,ships with databases,distribution,,no region in name,1,1985,SNK,Shooter - Flying Vertical,arian,_Arcade/_alternatives/_ASO/Arian Mission.mra
 Armed F (Japan),core,native,confirmed by DB tags,ccw,yes,ArmedFMD,ships with databases,distribution,coinop,Japan,3,1988,Nichibutsu,Shooter - Flying Vertical,armedf,_Arcade/Armed F (Japan) [MD].mra

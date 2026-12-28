@@ -27,7 +27,7 @@ _Core STGs,Ajax (Japan),ajaxj,jtajax,jotego,parent only,Arcade ROMs DB,ajaxj.zip
 _Core STGs,Akuu Gallet (Japan),agalletj,CaveBanpresto,distribution,parent only,Arcade ROMs DB,agalletj.zip | agallet.zip,agalletj.zip
 _Core STGs,Arbalester,arbalest,jtarblst,jotego,covered,Arcade ROMs DB,arbalest.zip,
 _Core STGs,"Ares no Tsubasa (Japan, rev. A)",lwingsja,jtsectnz,jotego,parent only,Arcade ROMs DB,lwingsja.zip | lwings.zip,lwingsja.zip
-_Core STGs,Argus,argus,Meathax_Argus,ongo,covered,Ongo,argus.zip,
+_Core STGs,Argus,argus,jtargus,jotego,partial,Ongo,argus.zip | jtbeta.zip,jtbeta.zip
 _Core STGs,Arian Mission,arian,SNK_TripleZ80,distribution,no zip listed,,,
 _Core STGs,Ashura Blaster (Japan),ashuraj,TaitoB,ongo,parent only,Ongo,ashuraj.zip | ashura.zip,ashuraj.zip
 _Core STGs,ASO,aso,SNK_TripleZ80,distribution,no zip listed,,,
@@ -44,7 +44,7 @@ _Core STGs,Cybattler,cybattlr,JalecoMS1BCD,kuze,covered,Ongo,cybattlr.zip,
 _Core STGs,Cyvern - The Dragon Weapons (Japan),cyvernj,SKNS,ongo,parent only,Ongo,cyvernj.zip | cyvern.zip | skns.zip,cyvernj.zip
 _Core STGs,Daikaiju no Gyakushu (rev 1),daikaiju,Meathax_Daikaiju,ongo,covered,Ongo,daikaiju.zip,
 _Core STGs,Daioh,daioh,ppriest_Seta,ongo,covered,Ongo,daioh.zip,
-_Core STGs,Daisenpu (Japan),daisenpu,jttaitox,jotego,partial,Arcade ROMs DB,daisenpu.zip | twinhawk.zip | cchip.zip | jtbeta.zip,daisenpu.zip | jtbeta.zip
+_Core STGs,Daisenpu (Japan),daisenpu,jttaitox,jotego,partial,Arcade ROMs DB,daisenpu.zip | twinhawk.zip | cchip.zip,daisenpu.zip
 _Core STGs,Dangerous Seed (Japan),dangseed,jtshouse,jotego,covered,Arcade ROMs DB,dangseed.zip,
 _Core STGs,"Dangun Feveron (Japan, 98-09-17 VER.)",dfeveron,cave,distribution,partial,Arcade ROMs DB,dfeveron.zip | feversos.zip,dfeveron.zip
 _Core STGs,"Detana!! Twin Bee (Japan, version J)",detatwin,jtriders,jotego,partial,Arcade ROMs DB,detatwin.zip | blswhstl.zip,detatwin.zip
